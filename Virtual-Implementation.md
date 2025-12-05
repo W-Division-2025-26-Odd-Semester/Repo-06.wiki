@@ -76,3 +76,17 @@
 
 <img width="873" height="456" alt="Screenshot 2025-12-05 214446" src="https://github.com/user-attachments/assets/9fc72d59-2dda-45e2-a1bc-d0258a2054fd" />
 
+
+
+## 6.3 Circuit Diagram
+
+
+
+![WhatsApp Image 2025-12-02 at 19 56 54_95d4a123](https://github.com/user-attachments/assets/759626f8-ecd1-4cad-8ed9-80ffccf6d739)
+
+
+
+## 6.4 Flow Chart
+
+
+
