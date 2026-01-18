@@ -1,5 +1,5 @@
 # 6.1 2D Sketches of All parts
-
+# Slide
 ![WhatsApp Image 2025-12-05 at 20 31 33_83954df1](https://github.com/user-attachments/assets/ffaf8ed9-0c41-46a1-9a1f-d2797ad13e7d)
 
 
