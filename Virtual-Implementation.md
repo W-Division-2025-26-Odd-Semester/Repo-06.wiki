@@ -8,15 +8,7 @@
 
 
 
-![WhatsApp Image 2025-12-05 at 20 13 05_12d629b6](https://github.com/user-attachments/assets/11146422-5fa6-4be4-bcf3-de7f1f7611ac)
-
-
-
 ![WhatsApp Image 2025-12-05 at 20 13 06_770591e7](https://github.com/user-attachments/assets/98ede674-fe3f-4f43-a091-08351150bbcd)
-
-
-
-![WhatsApp Image 2025-12-05 at 20 13 06_d1557ac6](https://github.com/user-attachments/assets/c68dad14-6419-45ef-a904-21a752fe1a91)
 
 
 
