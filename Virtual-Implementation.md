@@ -20,13 +20,6 @@
 
 
 
-![WhatsApp Image 2025-12-05 at 20 36 50_81147dcc](https://github.com/user-attachments/assets/a6bcf7ee-3eb8-475b-8857-a7eff088b67f)
-
-
-
-![WhatsApp Image 2025-12-05 at 20 36 51_8d113269](https://github.com/user-attachments/assets/44843378-64e6-448d-b1ab-08129881fd0b)
-
-
 
 
 ## 6.2 3D Modelling
